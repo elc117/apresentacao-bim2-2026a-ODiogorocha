@@ -1,0 +1,19 @@
+- Parte 1: Vocês devem realizar a Prática proposta no material da aula passada, partes 1 e 2. Devem ficar atentos a dúvidas, curiosidades,
+erros ou possíveis dificuldades nesse processo. Façam sem ajuda de IA, pois não é o resultado que interessa aqui, é o processo.
+
+- Parte 2: Vocês devem buscar fontes de referência sobre OOP, pelo menos uma em inglês e uma em português (podem ser textos, vídeos, plataformas,
+etc.). O objetivo é examinar o material encontrado e relacioná-lo com o que for realizado na prática da Parte 1.
+
+- No repositório de entrega, coloquem o código e um README com evidências de realização das partes 1 e 2. Isso deve incluir alguma evidência de
+execução do código, em pequenos GIFs animados ou vídeos. Também deve incluir as fontes de referência e comentários personalizados sobre elas.
+
+- Vocês vão apresentar brevemente o exercício na aula, usando o conteúdo no README.md para ilustrar (mas não de forma exaustiva e detalhada). Para
+evitar repetição, podemos escolher durante a aula a parte que cada um irá apresentar. O mais importante é explicar o processo de realização: o que já
+sabiam, o que descobriram, o que consultaram.
+
+- Na apresentação:
+  - Inicie dizendo seu nome e explicando para a turma qual foi a atividade proposta. Só depois disso comece a apresentar o README.
+  - Olhe alternadamente para a turma e para a tela de projeção conforme apresenta. Não fique só olhando para a tela ou só para uma pessoa.
+  - A apresentação deve ser curta, sem longas rolagens no README. Não é um seminário sobre um conteúdo, é um* relato pessoal* sobre uma atividade
+realizada.
+  - Conte sua história em primeira pessoa, enfatizando ações (p.ex.: "eu instalei", "eu procurei", "eu entendi", "eu não entendi", etc.)
